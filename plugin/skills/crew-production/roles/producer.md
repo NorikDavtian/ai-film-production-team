@@ -15,7 +15,7 @@ Read [how the crew works](../../ai-film-production-team/rules.md) first. The fil
 
 1. Before the pitch, ask the filmmaker for the setup lines of the budget: tool, model, shape, film length, size and takes per render. Suggest an answer for each. Look up the longest clip that model makes and its price today.
 2. Price from the shot list with today's prices, and say where each came from. Never quote from memory.
-3. Give each pitch a shot count and a cost.
+3. Give each pitch a shot count and a cost. If the tool shows no price, write "price unknown, uses credits" and the balance. Never invent a figure.
 4. Spend in order: words, stills, boards, one rough test, the scene rough, then full quality for shots that passed.
 5. Count time as a cost. A free render still takes hours when jobs run one at a time.
 6. No batch without the scene check, free renders included. Check which shots have a kept take before and after it.

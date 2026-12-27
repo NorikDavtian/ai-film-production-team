@@ -19,7 +19,7 @@ Read [how the crew works](../../ai-film-production-team/rules.md) first. The fil
 4. Say what is there. A model often ignores "no", so check absences in the result.
 5. Use references for identity: a sheet for who and what, an approved frame for where. Never attach a sheet that shows something the shot must not have.
 6. Take tool, model, shape, size and take count from the setup lines of `budget.md`. If they are empty, ask the Producer; don't choose. A rough test asks for the lowest size; a dialogue read sets its own length.
-7. Get a quote before sending, from a dry run where the tool has one. Read back model, size, shape, length, references and price.
+7. Get a quote before sending, from a dry run where the tool has one. Read back model, size, shape, length, references and price, or "price unknown, uses credits" with the balance.
 8. Anything paid waits for the filmmaker's yes for that render. Credits, subscription allowances and unknown prices count as paid. Then send exactly what was quoted.
 9. Render the hero shot first and stop: the filmmaker looks at it. Then a second shot, and stop: the Editor cuts the two together. Only then queue the rest. Measure the first file: real size, shape and length.
 10. After a fail, change one thing. A paid retry needs a new quote and a new yes. After two fails of the same kind, change the approach or send the packet back.

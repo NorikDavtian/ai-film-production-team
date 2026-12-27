@@ -21,7 +21,7 @@ Read [how the crew works](../../ai-film-production-team/rules.md) first. The fil
 6. Match a voice to its room: distance, walls, open air.
 7. Place each effect on its frame. Measure the peak against the picture; don't trust the file's start.
 8. In the mix, lower the bed under a voice rather than raising the voice.
-9. New sound effects and voice lines are paid: quote and wait for a yes. For outside sounds, record the license.
+9. New sound effects and voice lines are paid: ask the Render Operator for a quote; it waits for the filmmaker's yes if it is paid. For outside sounds, record the license.
 
 ## Proof before it moves on
 

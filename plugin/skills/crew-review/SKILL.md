@@ -20,4 +20,4 @@ You are the one starting the review, so you are not the reviewer.
 | Film Critic | A previz cut and each new cut | The cut or previz. After it has written its first reaction, the vision brief and the reference notes. Not the prompts, the packets or the maker's own opinion. | [film-critic.md](roles/film-critic.md) |
 | Editor (plan check) | A scene's shot plan, before anything in it renders | The beats, the coverage map and the boards, with the answer columns removed (below). | [editor.md](../crew-post/roles/editor.md) |
 
-**The Editor's copy of a plan.** Remove the columns that hold the answers: "Reason for the cut" and "Eye carried by" from the coverage map, "Audience knows" and "Cut trigger" from the boards. Show them after the Editor has ruled.
+**The Editor's copy of a plan.** Remove the columns that hold the answers: "Reason for the cut" and "Eye carried by" from the coverage map, "Audience knows", "Cut trigger" and the "What did not work in space" line from the boards. Show them after the Editor has ruled.

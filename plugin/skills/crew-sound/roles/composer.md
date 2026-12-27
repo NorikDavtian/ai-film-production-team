@@ -17,7 +17,7 @@ Read [how the crew works](../../ai-film-production-team/rules.md) first. The fil
 2. Write a theme short enough to survive being cut to four bars.
 3. Mark the hits: the frame, and what lands there. Leave room for every line.
 4. Keep one small set of instruments across the film.
-5. If you generate the cue, write the prompt as instruments, tempo, key, structure and what is absent. Never name a living artist. Quote it, and wait for the filmmaker's yes if it is paid.
+5. If you generate the cue, write the prompt as instruments, tempo, key, structure and what is absent. Never name a living artist. Ask the Render Operator for a quote; it waits for the filmmaker's yes if it is paid.
 6. Deliver the mix and, where the tool allows, stems the Editor can thin out.
 7. File every version with the exact prompt and model.
 8. Play it against the picture before handing it over, and say what you could not hear.

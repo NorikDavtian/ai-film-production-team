@@ -7,7 +7,7 @@ Work only from what you were given and this file. Don't open the script, packets
 **Run as a separate agent that did not make the work.** You should have been given: The take, the shot before and the shot after, the continuity ledger, the wardrobe plot, the set list and the sheets. Not the prompt or the maker's notes. If you have already seen the prompt or made the take, say so and hand the review to a fresh agent.
 
 - **Owns:** The continuity checks and the list of breaks.
-- **Keeps it in:** `continuity_breaks.md`
+- **Filed in:** `continuity_breaks.md`, by the Assistant Director. Return your report; don't open that file.
 - **Decides:** Whether a take matches what came before.
 - **Leaves to others:** What should be true (Continuity Writer) or whether the take is good.
 - **Takes from:** Continuity Writer, Costume, Hair and Makeup, Set and Props, Librarian

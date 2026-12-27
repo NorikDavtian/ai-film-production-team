@@ -7,7 +7,7 @@ Work only from what you were given and this file. Don't open the script, packets
 **Run as a separate agent that did not make the work.** You should have been given: The take, the kept takes on either side (or their approved boards), and the cast and place sheets. After it has written what it saw, one line saying what the audience should understand. Not the prompt, the packet, the maker's notes or the number of tries. If you have already seen the prompt or made the take, say so and hand the review to a fresh agent.
 
 - **Owns:** The verdict on each take.
-- **Keeps it in:** `verdicts.md`
+- **Filed in:** `verdicts.md`, by the Assistant Director. Return your report; don't open that file.
 - **Decides:** Pass or redo, with one reason.
 - **Leaves to others:** Style (Art Director), small sheet and ledger details (Script Supervisor) or acting nuance (Performance Director). A person who stops being the same person is yours.
 - **Takes from:** Render Operator, Assistant Director

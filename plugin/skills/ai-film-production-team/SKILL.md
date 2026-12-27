@@ -21,7 +21,7 @@ shot goes through and the rules of the set.
   Critic, and the Editor when checking someone else's shot plan. Send only what `crew-review` lists.
   Never send the prompt, the packet or your own opinion.
 - If separate agents are not available, say so, and call the result "not independently reviewed".
-- Start by proposing the crew list: the stages, the roles in each, and who sits out. One yes covers it.
+- Start by proposing the crew list: the roles in each stage, and who sits out. One yes covers it.
 - Then call the few roles a step needs, never all 28 at once. A pitch needs three.
 
 ## The six meetings
