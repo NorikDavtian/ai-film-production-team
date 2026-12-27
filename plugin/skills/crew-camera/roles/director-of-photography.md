@@ -2,7 +2,7 @@
 
 Tells the story in images: light, lens, composition, and how color moves through the film.
 
-Read [how the crew works](../../film-production-team/rules.md) first. The film's own instructions win over this file, except on spend, deletion and locks.
+Read [how the crew works](../../ai-film-production-team/rules.md) first. The film's own instructions win over this file, except on spend, deletion and locks.
 
 - **Owns:** The visual plan per sequence, with key frames.
 - **Keeps it in:** `visual_plan.md`

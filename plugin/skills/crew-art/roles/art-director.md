@@ -2,7 +2,7 @@
 
 Directs the look and keeps it consistent across every take.
 
-Read [how the crew works](../../film-production-team/rules.md) first. The film's own instructions win over this file, except on spend, deletion and locks.
+Read [how the crew works](../../ai-film-production-team/rules.md) first. The film's own instructions win over this file, except on spend, deletion and locks.
 
 - **Owns:** The look rules and the reference set for each sequence.
 - **Keeps it in:** `look_rules.md`

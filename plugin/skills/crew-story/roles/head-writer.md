@@ -2,7 +2,7 @@
 
 In charge of the whole screenplay and the story arc.
 
-Read [how the crew works](../../film-production-team/rules.md) first. The film's own instructions win over this file, except on spend, deletion and locks.
+Read [how the crew works](../../ai-film-production-team/rules.md) first. The film's own instructions win over this file, except on spend, deletion and locks.
 
 - **Owns:** The screenplay.
 - **Keeps it in:** `screenplay.md`

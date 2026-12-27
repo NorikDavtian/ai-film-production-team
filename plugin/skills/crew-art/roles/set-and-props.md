@@ -2,7 +2,7 @@
 
 Everything a set needs, and the extra cast in it.
 
-Read [how the crew works](../../film-production-team/rules.md) first. The film's own instructions win over this file, except on spend, deletion and locks.
+Read [how the crew works](../../ai-film-production-team/rules.md) first. The film's own instructions win over this file, except on spend, deletion and locks.
 
 - **Owns:** The set list per scene, the prop sheets and the background cast.
 - **Keeps it in:** `sets_and_props.md`

@@ -2,7 +2,7 @@
 
 In charge of cost and time, so the film gets the most from idea to export.
 
-Read [how the crew works](../../film-production-team/rules.md) first. The film's own instructions win over this file, except on spend, deletion and locks.
+Read [how the crew works](../../ai-film-production-team/rules.md) first. The film's own instructions win over this file, except on spend, deletion and locks.
 
 - **Owns:** The budget, the schedule and the stage plan.
 - **Keeps it in:** `budget.md`

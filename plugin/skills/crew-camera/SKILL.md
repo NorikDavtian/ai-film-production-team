@@ -5,7 +5,7 @@ description: "Plans a film's light, lens, composition, shot list and coverage. U
 
 # Camera
 
-1. Read [how the crew works](../film-production-team/rules.md): the stages, the shot packet, the rules of the set.
+1. Read [how the crew works](../ai-film-production-team/rules.md): the stages, the shot packet, the rules of the set.
 2. Pick the role the work needs and read its file. Read only that one, unless the work crosses roles.
 3. Say which role you are playing. One role at a time, each writing its own document.
 
