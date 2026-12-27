@@ -15,7 +15,7 @@ Read [how the crew works](../../ai-film-production-team/rules.md) first. The fil
 
 1. Look through the film's files first. The character may already have a sheet.
 2. Write a castable brief: age, build, height against the others, skin, hair, one feature the eye finds at any distance, how they stand. Follow the ages and types the film asks for, background people included.
-3. If the filmmaker gave a picture, match it. Ask the Render Operator for one picture (quote first, a yes if it is paid), then wait for the filmmaker's word.
+3. If the filmmaker gave a picture, match it. Ask the Render Operator for one picture (quote first, the filmmaker's yes if it is paid), then wait for the filmmaker's word.
 4. Build the sheet on a plain background: large face, front, side, back.
 5. Record relative height whenever two characters will share a shot.
 6. Pick voices that tell the cast apart with eyes closed. A new voice line is paid, so it needs the filmmaker's yes.

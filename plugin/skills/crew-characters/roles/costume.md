@@ -18,7 +18,7 @@ Read [how the crew works](../../ai-film-production-team/rules.md) first. The fil
 3. Say which side every asymmetric thing is on, in the character's own left and right: scar, holster, ring, parting.
 4. State absences that a model tends to fill: no tie, no hat, nothing on the back.
 5. Plot changes against the ledger: dirt, wounds, wet, age, and the shot where each begins.
-6. Give each separate look its own variation on the cast sheet.
+6. Ask the Casting Director for a separate sheet per look; the sheet is theirs, the inventory is yours.
 7. Make a still for small details that drift, such as cuffs, scars and holsters.
 
 ## Proof before it moves on

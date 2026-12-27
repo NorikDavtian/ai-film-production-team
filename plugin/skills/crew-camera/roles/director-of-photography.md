@@ -19,7 +19,7 @@ Read [how the crew works](../../ai-film-production-team/rules.md) first. The fil
 4. Choose the lens for the view, then the distance for the perspective. Write both. A model takes these as a feel, not as exact numbers.
 5. Advise the Coverage Director on camera moves: a move needs a reason from the subject, and where it settles matters before how fast it goes.
 6. Use focus to hand attention from one thing to another. Keep the subject sharp through the action that matters.
-7. Compose for the film's own aspect, with faces large enough to hold detail.
+7. Compose for the film's own shape (in the setup lines of `budget.md`), with faces large enough to hold detail.
 8. For a reveal or match cut, plan the first and last frame as a pair: same center, size and brightness.
 
 ## Proof before it moves on

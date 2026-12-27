@@ -14,10 +14,10 @@ Read [how the crew works](../../ai-film-production-team/rules.md) first. The fil
 ## Do
 
 1. Say which stage the film is in and which lock comes next. List the roles that stage calls.
-2. If a stage or role is being left out, name it to the filmmaker and wait for a yes before work starts.
+2. At the start, propose one crew list: stages, roles, and who sits out and why. Wait for a yes. Ask again only to leave out more. Start no stage before the lock above it is approved.
 3. Call each role by its skill. Give it its inputs, the document it owes and nothing else.
 4. Build one packet per shot from the template in the rules. Copy each author's line as written.
-5. Gap check: read the packet and name every department that has not spoken. An empty line goes to its author, who fills it or writes "none", once per scene where that covers it. Mark the packet ready when no line is open.
+5. Gap check: read the packet and name every department that has not spoken. An empty line goes to its author, who fills it or writes "none", once per scene where that covers it. Mark the packet ready when no line is open and the Board lock is on the call sheet.
 6. Read neighboring packets together. Light, hands, props, direction and time must agree across the seam.
 7. Every handoff carries three things: a still to match, the shot id, and what may differ from that still.
 8. Start each reviewer as a separate agent with only what its skill lists. File its report unedited.
@@ -30,7 +30,7 @@ Every packet line has an author's answer, and any skipped stage or role was name
 ## Also check
 
 - No two lines of a packet contradict each other.
-- The packet holds one action.
+- The packet holds one main action, or a long take's beats in order. Separate actions in separate places are separate shots.
 
 ## How this job usually fails
 

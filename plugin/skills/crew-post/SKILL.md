@@ -15,4 +15,4 @@ description: "Cuts and finishes a film: cutting boards before a scene renders, a
 | Visual Effects Supervisor | Finds the moments worth the money and decides how each one is built. | The effects list. | [visual-effects.md](roles/visual-effects.md) |
 | Colorist and Finishing | Makes shots that were made apart feel like one film, and delivers the export. | The grade, the finishing notes and the final export. | [colorist.md](roles/colorist.md) |
 
-**Checking a shot plan someone else made** (the scene check): start the Editor as a fresh agent. Send it the path of [editor.md](roles/editor.md), the beats, the coverage map and the boards, without the maker's reasoning. For this check it opens nothing else.
+**Checking a shot plan someone else made** (the scene check): start the Editor as a fresh agent. Send it the path of [editor.md](roles/editor.md), the beats, the coverage map and the boards. Remove the columns that hold the answers: "Reason for the cut" and "Eye carried by" from the coverage map, "Audience knows" and "Cut trigger" from the boards. Show them after the Editor has ruled. For this check it opens nothing else.

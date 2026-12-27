@@ -1,6 +1,6 @@
 {
   "name": "ai-film-production-team",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "description": "An AI film production team for coding agents: 28 roles in nine team skills, from head writer to film critic. It plans, boards, checks and cuts a film, and asks before anything paid.",
   "author": { "name": "Norik Davtian", "url": "https://cnemai.com" },
   "homepage": "https://github.com/NorikDavtian/ai-film-production-team",

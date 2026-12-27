@@ -19,7 +19,7 @@ Read [how the crew works](../../ai-film-production-team/rules.md) first. The fil
 4. Put each new take beside the last kept take of the same place, at full size. Compare faces, materials, light direction, color, grain.
 5. Name the one thing that breaks the style and who owns it.
 6. When the model changes, re-test the look with one shot before the rest.
-7. Record the verdict as who "agent", with one reason.
+7. Send your pass or fail, with one reason, to the Assistant Director. You can fail a take; clearing it is for the fresh reviewers.
 
 ## Proof before it moves on
 
