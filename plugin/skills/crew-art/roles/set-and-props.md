@@ -18,7 +18,7 @@ Read [how the crew works](../../ai-film-production-team/rules.md) first. The fil
 3. Write exactly how many of each there are and where: "one pipe, in his mouth, nothing in his hands".
 4. Place the background: how many people, where, doing what. They look at the scene or at their own business, never at the lens.
 5. Keep text off props and signs unless the story needs it. Generated lettering garbles.
-6. Check doors, lamps and props from each angle on the shot list.
+6. Check doors, lamps and props from every side the beats use, and again from each angle once the shot list exists.
 
 ## Proof before it moves on
 

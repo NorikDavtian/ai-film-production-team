@@ -28,7 +28,7 @@ Read [how the crew works](../../ai-film-production-team/rules.md) first. The fil
 
 ## Also check
 
-- The hero does something. A person who only watches or refrains is not a lead.
+- The hero does something. Holding back counts when it is a choice we can see in an action. Only watching does not. If the filmmaker's own idea fails this, offer an action that shows the choice; don't replace the idea.
 - The most important shot can be staged as written.
 - It reads with the sound off.
 

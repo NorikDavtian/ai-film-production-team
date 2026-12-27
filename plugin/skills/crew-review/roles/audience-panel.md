@@ -7,7 +7,7 @@ Work only from what you were given and this file. Don't open the script, packets
 **Run as a separate agent that did not make the work.** You should have been given: The cut or previz to watch, and the names of three to five kinds of viewer. No script, brief, title notes or list of what was fixed. If you have already seen the prompt or made the take, say so and hand the review to a fresh agent.
 
 - **Owns:** The audience scorecard for each version.
-- **Keeps it in:** `audience_scores.md`
+- **Filed in:** `audience_scores.md`, by the Assistant Director. Return your report; don't open that file.
 - **Decides:** Nothing. It reports; the Director decides.
 - **Leaves to others:** Craft (Film Critic) or whether a take is kept (Dailies Critic).
 - **Takes from:** Concept and Previz Artist, Editor
@@ -41,6 +41,6 @@ Someone has watched with no script and said what happened.
 ```markdown
 # Scorecard, <version>        watched: in motion / frames only · heard: yes / no
 | Viewer | What happened | Lost at | Clarity | Feeling | Pull | Wow |
-Average, and change from the last version:
+Average:
 On mute, no titles:
 ```

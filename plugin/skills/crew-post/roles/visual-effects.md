@@ -19,7 +19,7 @@ Read [how the crew works](../../ai-film-production-team/rules.md) first. The fil
 4. Say what stays solid, what changes, and on which frame.
 5. For something that interacts, plan contact first: what touches what, then what gives way.
 6. Use a fixed seed for anything made in code, so a frame looks the same twice.
-7. Ask the Render Operator for one rough test at the lowest size (quote first, a yes if it is paid), and show it before a scene depends on it.
+7. Ask the Render Operator for one rough test at the lowest size (quote first, the filmmaker's yes if it is paid), and show it before a scene depends on it.
 8. Look at the frames around the change at full size: flashes, doubled edges, missing parts.
 
 ## Proof before it moves on

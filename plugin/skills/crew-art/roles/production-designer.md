@@ -16,7 +16,7 @@ Read [how the crew works](../../ai-film-production-team/rules.md) first. The fil
 1. Set the year the world stopped changing, where it is, and who keeps it up.
 2. Choose a palette of about five colors, each tied to a material. Name the one color only one thing may have.
 3. Design each place so it tells story with nobody in it.
-4. Draw every place from the views the shots will need: two opposite directions, the way in, the way out. A view the sheet lacks will be invented by the model.
+4. Draw every place from the views the scene beats suggest: two opposite directions, the way in, the way out. A view the sheet lacks will be invented by the model.
 5. Compare those views and fix what disagrees: doors, windows, lamps, stairs.
 6. Record real scale: ceiling height, door width, how many steps across.
 7. List what never appears, then write it as what is there instead, because models handle "no" badly.

@@ -13,7 +13,7 @@ Read [how the crew works](../../ai-film-production-team/rules.md) first. The fil
 
 ## Do
 
-1. Start with the longest take that can hold the action. Check the longest clip the film's model makes, today, in the tool you will render with.
+1. Start with the longest take that can hold the action. The longest clip the film's model makes is in the setup lines of `budget.md`; ask the Producer if it is empty.
 2. Add a cut away from it only with a written reason: new information, a reaction, a change of scale, a rhythm the scene needs.
 3. Never turn a beat sheet into one short clip per beat. Shots made alone rarely cut together.
 4. Set the geography once, early, then hold the side of the line the camera is on.
