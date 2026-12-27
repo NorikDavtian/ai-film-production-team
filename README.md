@@ -1,6 +1,6 @@
 # Film Production Team
 
-**28 film crew roles for your coding agent, from head writer to film critic.**
+**A film crew for AI agents: 28 roles, from head writer to film critic.**
 
 One agent asked to make a film agrees with itself. This gives it a crew: each role owns one document,
 decides one kind of thing and has to show proof before the work moves on. Reviewers run as fresh
@@ -17,6 +17,10 @@ In Claude Code:
 ```
 
 Then say what you want to make: "Use the film production team. I have an idea for a one-minute film about…"
+
+Using another agent? The skills are plain Markdown. Point it at
+[the main skill](plugin/skills/film-production-team/SKILL.md) and keep the `skills` folder together, because
+the files link to each other. Only the Claude Code install has been tested.
 
 ## The skills
 

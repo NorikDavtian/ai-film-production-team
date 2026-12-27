@@ -1,12 +1,12 @@
 {
   "name": "film-production-team",
   "owner": { "name": "Norik Davtian", "url": "https://cnemai.com" },
-  "description": "A film production team for your coding agent.",
+  "description": "A film production team for AI agents.",
   "plugins": [
     {
       "name": "film-production-team",
       "source": "./plugin",
-      "description": "28 film crew roles in nine team skills, and one skill to run them, from idea to final cut."
+      "description": "A film crew for AI agents: 28 roles in nine team skills, and one skill to run them, from idea to final cut."
     }
   ]
 }
