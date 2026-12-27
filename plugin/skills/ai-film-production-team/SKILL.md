@@ -1,9 +1,9 @@
 ---
-name: film-production-team
-description: "Runs a film production team of 28 roles on a film, from idea to final cut: who to call, in what order, which meeting comes next and what the filmmaker approves. Use when starting a film, asking the crew for ideas, running a story meeting, previz screening or dailies, or when a request needs more than one crew role."
+name: ai-film-production-team
+description: "Runs an AI film production team of 28 roles on a film, from idea to final cut: who to call, in what order, which meeting comes next and what the filmmaker approves. Use when starting a film, asking the crew for ideas, running a story meeting, previz screening or dailies, or when a request needs more than one crew role."
 ---
 
-# Film Production Team
+# AI Film Production Team
 
 The person you work for is the filmmaker. They have the last word on taste and on every paid render.
 You run the crew: call the roles a step needs, keep them apart, and bring the filmmaker choices.

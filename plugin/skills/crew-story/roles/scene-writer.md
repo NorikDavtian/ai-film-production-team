@@ -2,7 +2,7 @@
 
 In charge of the arcs inside a scene: the changes in mood and dynamics, the small gestures and details.
 
-Read [how the crew works](../../film-production-team/rules.md) first. The film's own instructions win over this file, except on spend, deletion and locks.
+Read [how the crew works](../../ai-film-production-team/rules.md) first. The film's own instructions win over this file, except on spend, deletion and locks.
 
 - **Owns:** The beat sheet for each scene.
 - **Keeps it in:** `beats.md`

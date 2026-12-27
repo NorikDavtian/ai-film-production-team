@@ -2,7 +2,7 @@
 
 Turns a shot packet into the render itself.
 
-Read [how the crew works](../../film-production-team/rules.md) first. The film's own instructions win over this file, except on spend, deletion and locks.
+Read [how the crew works](../../ai-film-production-team/rules.md) first. The film's own instructions win over this file, except on spend, deletion and locks.
 
 - **Owns:** The recipe for each take and its quoted cost.
 - **Keeps it in:** `recipes.md`

@@ -1,4 +1,4 @@
-# Film Production Team
+# AI Film Production Team
 
 **A film crew for AI agents: 28 roles, from head writer to film critic.**
 
@@ -13,20 +13,20 @@ It is instructions only. It adds no tools, and works with whatever you write, re
 In Claude Code:
 
 ```text
-/plugin install film-production-team --marketplace NorikDavtian/film-production-team
+/plugin install ai-film-production-team --marketplace NorikDavtian/ai-film-production-team
 ```
 
-Then say what you want to make: "Use the film production team. I have an idea for a one-minute film about…"
+Then say what you want to make: "Use the AI film production team. I have an idea for a one-minute film about…"
 
 Using another agent? The skills are plain Markdown. Point it at
-[the main skill](plugin/skills/film-production-team/SKILL.md) and keep the `skills` folder together, because
+[the main skill](plugin/skills/ai-film-production-team/SKILL.md) and keep the `skills` folder together, because
 the files link to each other. Only the Claude Code install has been tested.
 
 ## The skills
 
 | Skill | Who is in it |
 |---|---|
-| `film-production-team` | Runs the crew: the meetings, the order of work, who to call |
+| `ai-film-production-team` | Runs the crew: the meetings, the order of work, who to call |
 | `crew-direction` | Director, Assistant Director |
 | `crew-story` | Reference Researcher, Head Writer, Scene Writer, Continuity Writer |
 | `crew-characters` | Casting Director; Performance Director; Costume, Hair and Makeup |
@@ -37,13 +37,13 @@ the files link to each other. Only the Claude Code install has been tested.
 | `crew-production` | Producer, Render Operator, Librarian |
 | `crew-review` | Dailies Critic, Script Supervisor, Audience Panel, Film Critic |
 
-A role's file loads only when it is played. [How the crew works](plugin/skills/film-production-team/rules.md)
+A role's file loads only when it is played. [How the crew works](plugin/skills/ai-film-production-team/rules.md)
 has the six stages, the shot packet and the rules of the set.
 
 ## Change a role
 
 Edit `plugin/skills/crew-<team>/roles/<role>.md`. If you change who owns a document or a packet line,
-change `plugin/skills/film-production-team/rules.md` too. Raise the version in `plugin/.claude-plugin/plugin.json`,
+change `plugin/skills/ai-film-production-team/rules.md` too. Raise the version in `plugin/.claude-plugin/plugin.json`,
 then check it:
 
 ```bash

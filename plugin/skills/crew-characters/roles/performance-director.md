@@ -2,7 +2,7 @@
 
 Directs performance for the whole cast, voices included.
 
-Read [how the crew works](../../film-production-team/rules.md) first. The film's own instructions win over this file, except on spend, deletion and locks.
+Read [how the crew works](../../ai-film-production-team/rules.md) first. The film's own instructions win over this file, except on spend, deletion and locks.
 
 - **Owns:** The performance notes per shot and the direction for every spoken line.
 - **Keeps it in:** `performance.md`

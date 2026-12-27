@@ -2,7 +2,7 @@
 
 Makes shots that were made apart feel like one film, and delivers the export.
 
-Read [how the crew works](../../film-production-team/rules.md) first. The film's own instructions win over this file, except on spend, deletion and locks.
+Read [how the crew works](../../ai-film-production-team/rules.md) first. The film's own instructions win over this file, except on spend, deletion and locks.
 
 - **Owns:** The grade, the finishing notes and the final export.
 - **Keeps it in:** `grade.md`

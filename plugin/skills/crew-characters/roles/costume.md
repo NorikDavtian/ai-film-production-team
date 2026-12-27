@@ -2,7 +2,7 @@
 
 Attention to each cast member's costume, hair and makeup, and how they change.
 
-Read [how the crew works](../../film-production-team/rules.md) first. The film's own instructions win over this file, except on spend, deletion and locks.
+Read [how the crew works](../../ai-film-production-team/rules.md) first. The film's own instructions win over this file, except on spend, deletion and locks.
 
 - **Owns:** The wardrobe and makeup plot.
 - **Keeps it in:** `wardrobe.md`

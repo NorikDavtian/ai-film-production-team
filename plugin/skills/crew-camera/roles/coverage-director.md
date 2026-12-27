@@ -2,7 +2,7 @@
 
 Makes sure the angles cover the scene and deliver what the brief promises.
 
-Read [how the crew works](../../film-production-team/rules.md) first. The film's own instructions win over this file, except on spend, deletion and locks.
+Read [how the crew works](../../ai-film-production-team/rules.md) first. The film's own instructions win over this file, except on spend, deletion and locks.
 
 - **Owns:** The shot list and coverage map per scene.
 - **Keeps it in:** `shot_list.md`

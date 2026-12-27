@@ -2,7 +2,7 @@
 
 Writes the themes, cues and songs the Music Supervisor asks for.
 
-Read [how the crew works](../../film-production-team/rules.md) first. The film's own instructions win over this file, except on spend, deletion and locks.
+Read [how the crew works](../../ai-film-production-team/rules.md) first. The film's own instructions win over this file, except on spend, deletion and locks.
 
 - **Owns:** Each cue and its versions.
 - **Keeps it in:** `cues/<cue>.md`
