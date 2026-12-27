@@ -1,6 +1,6 @@
 # AI Film Production Team
 
-![Max, a tiger in a white lab coat and dark glasses, plays a scene in a diner booth at night while a young film crew and a cinema camera watch from the foreground](docs/img/max-on-set.jpg)
+![Max, a tiger in a white lab coat and dark glasses, plays a scene in a diner booth at night while a young film crew and a cinema camera watch from the foreground](docs/img/max-in-the-diner.jpg)
 
 **A film crew for AI agents: 28 roles, from head writer to film critic.**
 
