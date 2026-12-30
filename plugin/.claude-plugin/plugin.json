@@ -1,9 +1,20 @@
 {
-  "name": "ai-film-production-team",
-  "version": "2.2.0",
-  "description": "An AI film production team for coding agents: 28 roles in nine team skills, from head writer to film critic. It plans, boards, checks and cuts a film, and asks before anything paid.",
-  "author": { "name": "Norik Davtian", "url": "https://cnemai.com" },
-  "homepage": "https://github.com/cnemai/ai-film-production-team",
-  "repository": "https://github.com/cnemai/ai-film-production-team",
-  "keywords": ["film", "screenwriting", "storyboard", "previz", "editing", "ai video", "ai agents"]
+  "name": "crew",
+  "version": "3.0.0",
+  "description": "A film crew for coding agents: 28 roles, from head writer to film critic. Type /crew and your idea. It plans, boards, checks and cuts a film, and asks before anything paid.",
+  "author": {
+    "name": "Norik Davtian",
+    "url": "https://cnemai.com"
+  },
+  "homepage": "https://github.com/cnemai/crew",
+  "repository": "https://github.com/cnemai/crew",
+  "keywords": [
+    "film",
+    "screenwriting",
+    "storyboard",
+    "previz",
+    "editing",
+    "ai video",
+    "ai agents"
+  ]
 }

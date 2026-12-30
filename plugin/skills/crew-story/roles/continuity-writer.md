@@ -2,7 +2,7 @@
 
 In charge of story connections, transitions and continuity on the page.
 
-Read [how the crew works](../../ai-film-production-team/rules.md) first. The film's own instructions win over this file, except on spend, deletion and locks.
+Read [how the crew works](../../crew/rules.md) first. The film's own instructions win over this file, except on spend, deletion and locks.
 
 - **Owns:** The continuity ledger.
 - **Keeps it in:** `continuity.md`

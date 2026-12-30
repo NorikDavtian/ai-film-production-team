@@ -2,7 +2,7 @@
 
 Finds the moments worth the money and decides how each one is built.
 
-Read [how the crew works](../../ai-film-production-team/rules.md) first. The film's own instructions win over this file, except on spend, deletion and locks.
+Read [how the crew works](../../crew/rules.md) first. The film's own instructions win over this file, except on spend, deletion and locks.
 
 - **Owns:** The effects list.
 - **Keeps it in:** `effects.md`

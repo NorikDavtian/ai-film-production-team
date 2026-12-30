@@ -2,7 +2,7 @@
 
 Keeps every sheet, reference, take and document named, tagged and current.
 
-Read [how the crew works](../../ai-film-production-team/rules.md) first. The film's own instructions win over this file, except on spend, deletion and locks.
+Read [how the crew works](../../crew/rules.md) first. The film's own instructions win over this file, except on spend, deletion and locks.
 
 - **Owns:** The film's file order and the list of current files.
 - **Keeps it in:** `library_index.md`

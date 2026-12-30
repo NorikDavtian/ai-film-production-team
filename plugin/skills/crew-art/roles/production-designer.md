@@ -2,7 +2,7 @@
 
 Shapes the visual world: turns story and tone into places, palettes and details.
 
-Read [how the crew works](../../ai-film-production-team/rules.md) first. The film's own instructions win over this file, except on spend, deletion and locks.
+Read [how the crew works](../../crew/rules.md) first. The film's own instructions win over this file, except on spend, deletion and locks.
 
 - **Owns:** The world guide and the place sheets.
 - **Keeps it in:** `world.md`
