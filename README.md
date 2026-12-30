@@ -15,7 +15,7 @@ It is instructions only. It adds no tools, and works with whatever you write, re
 In Claude Code:
 
 ```text
-/plugin install ai-film-production-team --marketplace NorikDavtian/ai-film-production-team
+/plugin install ai-film-production-team --marketplace cnemai/ai-film-production-team
 ```
 
 Then say what you want to make: "Use the AI film production team. I have an idea for a one-minute film about…"
