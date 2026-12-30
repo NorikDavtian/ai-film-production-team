@@ -12,16 +12,16 @@ It is instructions only. It adds no tools, and works with whatever you write, re
 
 ## Install
 
-**In any coding agent**, paste this and let it work:
-
-```text
-Set up the film crew in this project: https://github.com/cnemai/crew
-```
-
 **In Claude Code**, one line does it:
 
 ```text
 /plugin install crew --marketplace cnemai/crew
+```
+
+**In any other coding agent**, paste this and let it work:
+
+```text
+Set up the film crew in this project: https://github.com/cnemai/crew
 ```
 
 ## Use it
