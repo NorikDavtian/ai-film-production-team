@@ -2,7 +2,7 @@
 
 Reads films and songs close to the vision and brings back the craft moves worth borrowing.
 
-Read [how the crew works](../../ai-film-production-team/rules.md) first. The film's own instructions win over this file, except on spend, deletion and locks.
+Read [how the crew works](../../crew/rules.md) first. The film's own instructions win over this file, except on spend, deletion and locks.
 
 - **Owns:** The reference notes, tied to the vision brief.
 - **Keeps it in:** `references.md`

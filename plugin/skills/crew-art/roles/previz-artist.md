@@ -2,7 +2,7 @@
 
 The rough desk. Boards a scene fast, then stages it in space, and tells every department what did not work.
 
-Read [how the crew works](../../ai-film-production-team/rules.md) first. The film's own instructions win over this file, except on spend, deletion and locks.
+Read [how the crew works](../../crew/rules.md) first. The film's own instructions win over this file, except on spend, deletion and locks.
 
 - **Owns:** The boards, the previz scenes and the staging frame for each shot.
 - **Keeps it in:** `boards.md`, and the previz tool's files

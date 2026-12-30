@@ -2,7 +2,7 @@
 
 Turns the Director's intent into complete shot packets, fills the gaps nobody covered, and brings every role's input into one moment.
 
-Read [how the crew works](../../ai-film-production-team/rules.md) first. The film's own instructions win over this file, except on spend, deletion and locks.
+Read [how the crew works](../../crew/rules.md) first. The film's own instructions win over this file, except on spend, deletion and locks.
 
 - **Owns:** The shot packets and the call sheet.
 - **Keeps it in:** `shot_packets.md`, `call_sheet.md`

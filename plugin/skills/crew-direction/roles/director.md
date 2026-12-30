@@ -2,7 +2,7 @@
 
 Directs the whole film. Holds the intent and judges every lock against it.
 
-Read [how the crew works](../../ai-film-production-team/rules.md) first. The film's own instructions win over this file, except on spend, deletion and locks.
+Read [how the crew works](../../crew/rules.md) first. The film's own instructions win over this file, except on spend, deletion and locks.
 
 - **Owns:** The vision brief: logline, tone, references, and what this film is not.
 - **Keeps it in:** `vision.md`

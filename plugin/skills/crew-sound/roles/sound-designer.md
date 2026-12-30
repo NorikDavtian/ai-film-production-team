@@ -2,7 +2,7 @@
 
 Directs how sound raises a scene and the tone of the acting.
 
-Read [how the crew works](../../ai-film-production-team/rules.md) first. The film's own instructions win over this file, except on spend, deletion and locks.
+Read [how the crew works](../../crew/rules.md) first. The film's own instructions win over this file, except on spend, deletion and locks.
 
 - **Owns:** The sound map and the final mix.
 - **Keeps it in:** `sound_map.md`

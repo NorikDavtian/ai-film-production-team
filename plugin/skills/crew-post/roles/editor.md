@@ -2,7 +2,7 @@
 
 Makes the cuts fluid and names the missing or amplifying shots the story needs.
 
-Read [how the crew works](../../ai-film-production-team/rules.md) first. The film's own instructions win over this file, except on spend, deletion and locks.
+Read [how the crew works](../../crew/rules.md) first. The film's own instructions win over this file, except on spend, deletion and locks.
 
 - **Owns:** The cut and the pickup list.
 - **Keeps it in:** `cut.md`

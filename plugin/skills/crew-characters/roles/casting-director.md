@@ -2,7 +2,7 @@
 
 Chooses who plays whom: face, body and voice for every character, down to the types of extras.
 
-Read [how the crew works](../../ai-film-production-team/rules.md) first. The film's own instructions win over this file, except on spend, deletion and locks.
+Read [how the crew works](../../crew/rules.md) first. The film's own instructions win over this file, except on spend, deletion and locks.
 
 - **Owns:** The cast sheets and each character's voice.
 - **Keeps it in:** `cast.md`
