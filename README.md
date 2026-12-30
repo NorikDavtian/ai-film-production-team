@@ -12,7 +12,13 @@ It is instructions only. It adds no tools, and works with whatever you write, re
 
 ## Install
 
-In Claude Code:
+**In any coding agent**, paste this and let it work:
+
+```text
+Set up the film crew in this project: https://github.com/cnemai/crew
+```
+
+**In Claude Code**, one line does it:
 
 ```text
 /plugin install crew --marketplace cnemai/crew
@@ -119,9 +125,26 @@ If another plugin of yours already has a `/crew` command, type `/crew:crew`.
 **Installed it as `ai-film-production-team`?** Run `/plugin marketplace update ai-film-production-team`.
 The plugin is renamed to `crew` in your settings, and its commands now start with `/crew`.
 
-Using another agent? The skills are plain Markdown. Point it at
-[the main skill](plugin/skills/crew/SKILL.md) and keep the `skills` folder together, because
-the files link to each other. Only the Claude Code install has been tested.
+The skills are plain Markdown, so any agent that reads files can follow them. Only the Claude Code
+install and `/crew` have been tried so far.
+
+## If you are an agent asked to set this up
+
+Someone pasted "Set up the film crew in this project" with this repo's address. Do this, then stop and
+report in three lines.
+
+1. **Claude Code:** don't copy files. Give the person the install line above; they run it, not you.
+   After it, `/crew` is the command.
+2. **Any other agent:** clone this repo into `.crew/` at the project's root (`git clone --depth 1
+   https://github.com/cnemai/crew .crew`), and add `.crew/` to `.gitignore` unless the person wants it
+   tracked. Keep the `plugin/skills` folder whole: its files link to each other.
+3. Add one line to the project's agent instructions file (`AGENTS.md`, `GEMINI.md` or the one your
+   agent reads), creating it only if the person agrees: "When I say crew, read
+   `.crew/plugin/skills/crew/SKILL.md` and follow it; what I say after the word is its input."
+4. Tell the person how to start: "crew, a one-minute film about …", or a verb such as "crew shots 2".
+   Wherever the skill files say `/crew`, the word "crew" in a message means the same.
+
+Change nothing else in the project, install nothing, and render nothing.
 
 ## The skills
 
